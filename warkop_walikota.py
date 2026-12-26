@@ -31,7 +31,6 @@ class RezilMenuNode:
         self.stok = stok
         self.next = None
 
-
 class RezilMenuLinkedList:
     """Singly Linked List biasa: next dari node terakhir menunjuk ke None."""
 
@@ -62,16 +61,19 @@ class RezilMenuLinkedList:
             return False
         node.stok = node.stok - jumlah
         return True
-
+    
     def rezil_restock_menu(self, kode, jumlah):
-        """Fitur wajib Kelompok 4: menambah stok pada node menu tertentu."""
-        if jumlah <= 0:
-            return False
-        node = self.rezil_cari_menu(kode)
-        if node is None:
-            return False
-        node.stok = node.stok + jumlah
-        return True
+            """Fitur wajib Kelompok 4: menambah stok pada node menu tertentu."""
+            # Validasi jumlah tambahan harus lebih dari 0
+            if jumlah <= 0:
+                return False
+            # Cari node menu berdasarkan kode di Singly Linked List
+            node = self.rezil_cari_menu(kode)
+            if node is None:
+                return False
+            # Tambah stok langsung pada node yang ditemukan
+            node.stok = node.stok + jumlah
+            return True
 
     def rezil_tampil_menu(self, judul="KATALOG MENU WARKOP WALIKOTA"):
         print("\n================ " + judul + " ================")
@@ -93,7 +95,6 @@ class RezilMenuLinkedList:
             curr = curr.next
         print("-" * 66 + "\n")
 
-
 class RezilItemNode:
     def __init__(self, kode, nama, kategori, harga, jumlah):
         self.kode = kode
@@ -102,7 +103,6 @@ class RezilItemNode:
         self.harga = harga
         self.jumlah = jumlah
         self.next = None
-
 
 class RezilUndoStack:
     """Stack manual (LIFO): item terakhir yang dimasukkan berada di top."""
