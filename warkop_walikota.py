@@ -307,7 +307,8 @@ class AnisaStrukDLL:
 # Modul 4 : Merge Sort Manual (Menu Harga Termahal & Omzet Terbesar)
 #           + File I/O Tutup Kasir (laporan_warkop_walikota.txt)
 # ============================================================
-
+# Modul 4 (Nadia): Merge Sort manual untuk harga menu dan omzet struk.
+# Data dibagi dua secara rekursif, lalu digabung sesuai urutan.
 
 class NadiaMergeSorter:
     """Merge Sort manual (divide and conquer) tanpa .sort() atau sorted()."""
@@ -435,7 +436,7 @@ def main():
     katalog.rezil_tambah_menu(107, "Pisang Epe Cokelat Keju", "Makanan", 18000, 5)
     katalog.rezil_tambah_menu(101, "Jalangkote (isi 3)", "Makanan", 10000, 12)
 
-    antrean = AnisaCircularQueue(kapasitas=5)
+    antrean = AnisaCircularQueue(kapasitas=3)
     riwayat = AnisaStrukDLL()
     sorter = NadiaMergeSorter()
     nomor_pesanan = 1
