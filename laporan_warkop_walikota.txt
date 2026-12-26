@@ -1,0 +1,10 @@
+==================================================
+LAPORAN PENUTUPAN KASIR WARKOP WALIKOTA (KEL 4)
+Urutan: Omzet Terbesar (Merge Sort Manual)
+==================================================
+1. Struk #1 | Pelanggan: Budi
+   Pesanan : Kopi Susu Gula Aren x3
+   Omzet   : Rp 45,000
+--------------------------------------------------
+TOTAL OMZET HARI INI: Rp 45,000
+==================================================
