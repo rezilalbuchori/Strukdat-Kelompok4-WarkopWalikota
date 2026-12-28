@@ -85,13 +85,14 @@ class RezilMenuLinkedList:
             return
         curr = self.head
         while curr is not None:
-            print(
-                str(curr.kode).ljust(4) + " | " +
-                curr.nama.ljust(23) + " | " +
-                curr.kategori.ljust(8) + " | Rp " +
-                format(curr.harga, ",").ljust(6) + " | " +
-                str(curr.stok) + " porsi"
-            )
+            if curr.kategori == "Minuman":
+                print(
+                    str(curr.kode).ljust(4) + " | " +
+                    curr.nama.ljust(23) + " | " +
+                    curr.kategori.ljust(8) + " | Rp " +
+                    format(curr.harga, ",").ljust(6) + " | " +
+                    str(curr.stok) + " porsi"
+                )
             curr = curr.next
         print("-" * 66 + "\n")
 
